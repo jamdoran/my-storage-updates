@@ -1,5 +1,5 @@
 # My Storage
 
-Updates for My Storage, a Mac app. It finds them by itself.
+**[Download My Storage](https://github.com/jamdoran/my-storage-updates/releases/latest/download/My-Storage.dmg)**, open it, and drag My Storage to Applications.
 
-To install it, download the zip from the [latest release](https://github.com/jamdoran/my-storage-updates/releases/latest), open it, and drag My Storage to Applications.
+It needs a Mac with Apple silicon and macOS 27.1 or later. After that it finds its updates by itself.
