@@ -5,19 +5,18 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>My Storage</title>
     <sparkle:bundleIdentifier>com.jamdoran.MyStorage</sparkle:bundleIdentifier>
     <item>
-      <title>0.28</title>
-      <pubDate>Sun, 27 Dec 2026 23:42:59 +0000</pubDate>
-      <sparkle:version>30</sparkle:version>
-      <sparkle:shortVersionString>0.28</sparkle:shortVersionString>
+      <title>0.29</title>
+      <pubDate>Sun, 27 Dec 2026 23:58:24 +0000</pubDate>
+      <sparkle:version>31</sparkle:version>
+      <sparkle:shortVersionString>0.29</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>27.1</sparkle:minimumSystemVersion>
       <description sparkle:format="markdown"><![CDATA[
-- Tick Private on anything you want to keep apart. It gets a list of its own in the sidebar.
-- Searching from the Private list finds only private things.
+- Private is now called Personal. Anything you ticked is still ticked.
 ]]></description>
-      <enclosure url="https://github.com/jamdoran/my-storage-updates/releases/download/b30/My-Storage-30.zip" type="application/octet-stream" sparkle:edSignature="X0qaFNMoVPjruu+OuObh/GRo9iuMQm+Q+BU26uHn1VGGOhkbJwueIcfD61WrU4nad2upiu4w7FwKiaoUfl4tDQ==" length="5485105"></enclosure>
+      <enclosure url="https://github.com/jamdoran/my-storage-updates/releases/download/b31/My-Storage-31.zip" type="application/octet-stream" sparkle:edSignature="F61EO5ZN6ii4c1A0i5XVszKGtUHTzdktaRKLdCmztZTufADUm4ID33P4A+Ed1R6jxQEDlf5CmGMKxHj0osIoAg==" length="5485267"></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: Rhv8ofJ52wXCvl4b4QX79twpqL0M2jSLCQaiE/mGMG8OIwPwUgstFaBH2w8/pLINmq7/3ODBrxoZ2QQNpOJlAA==
-length: 1320
+edSignature: V5fxPmMmgE3MvD72yl3qPhjWKvDIQ8xS+OTmdzLD5vTd7OrjBvLWv4Yo8YcJQel12qOx4KRECJG3UB8/5H+lAA==
+length: 1237
 -->
