@@ -5,18 +5,19 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>My Storage</title>
     <sparkle:bundleIdentifier>com.jamdoran.MyStorage</sparkle:bundleIdentifier>
     <item>
-      <title>0.25</title>
-      <pubDate>Sun, 27 Dec 2026 17:33:27 +0000</pubDate>
-      <sparkle:version>26</sparkle:version>
-      <sparkle:shortVersionString>0.25</sparkle:shortVersionString>
+      <title>0.27</title>
+      <pubDate>Sun, 27 Dec 2026 21:32:24 +0000</pubDate>
+      <sparkle:version>29</sparkle:version>
+      <sparkle:shortVersionString>0.27</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>27.1</sparkle:minimumSystemVersion>
       <description sparkle:format="markdown"><![CDATA[
-- A new icon: a map pin with a drill
+- Undo and Redo are more reliable.
+- Ready for the iPhone app, which shares the same library through iCloud.
 ]]></description>
-      <enclosure url="https://github.com/jamdoran/my-storage-updates/releases/download/b26/My-Storage-26.zip" type="application/octet-stream" sparkle:edSignature="LWjkSEE2P9+kdVGcTH3fSufO9G7DXYzgmzVoJ70LFavnW6WoKtIpdwXJ9Gj8QTmH0GMLrpEI1agXdmA+LeYVAg==" length="5465571"></enclosure>
+      <enclosure url="https://github.com/jamdoran/my-storage-updates/releases/download/b29/My-Storage-29.zip" type="application/octet-stream" sparkle:edSignature="3jQcg0llQXcIh0psHpL829lB/7YuYzQ1pVf5K4pdESyvWM9fPWh0Y7ZL96zNW66bq30gClYSHP0kREfHNJwKBQ==" length="5478893"></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 7V3qUIAhpIO4QRZXiADMu1Lb4JC18rwJGIetpH4Fmb7K8dFpChqqEbgJnd9atrpF7nx+IJ715u5dgDXEZBEuBw==
-length: 1203
+edSignature: YG/eFnGfJiwGQRyosDjYvYxTnVwS/5e+fj2VjOTXr8/g1vMMagMwqayRWjoX7YiAi6m/3fLIdhIOS2DKaRQqAQ==
+length: 1275
 -->
