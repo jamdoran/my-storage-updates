@@ -5,18 +5,18 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>My Storage</title>
     <sparkle:bundleIdentifier>com.jamdoran.MyStorage</sparkle:bundleIdentifier>
     <item>
-      <title>0.24</title>
-      <pubDate>Sun, 27 Dec 2026 17:10:21 +0000</pubDate>
-      <sparkle:version>25</sparkle:version>
-      <sparkle:shortVersionString>0.24</sparkle:shortVersionString>
+      <title>0.25</title>
+      <pubDate>Sun, 27 Dec 2026 17:33:27 +0000</pubDate>
+      <sparkle:version>26</sparkle:version>
+      <sparkle:shortVersionString>0.25</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>27.1</sparkle:minimumSystemVersion>
       <description sparkle:format="markdown"><![CDATA[
-- My Storage now keeps itself up to date
+- A new icon: a map pin with a drill
 ]]></description>
-      <enclosure url="https://github.com/jamdoran/my-storage-updates/releases/download/b25/My-Storage-25.zip" type="application/octet-stream" sparkle:edSignature="NSFWkfVl1iVY5eWNE/uqTgiSABckJt0HdBU2+m7e07KaE0l83+0mseWg4d8dN6Vq8GHynm15Ra2ymi82l4kaDg==" length="3460024"></enclosure>
+      <enclosure url="https://github.com/jamdoran/my-storage-updates/releases/download/b26/My-Storage-26.zip" type="application/octet-stream" sparkle:edSignature="LWjkSEE2P9+kdVGcTH3fSufO9G7DXYzgmzVoJ70LFavnW6WoKtIpdwXJ9Gj8QTmH0GMLrpEI1agXdmA+LeYVAg==" length="5465571"></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: o8gSSzRdEsVPEkGLNaIPHbEZzDboqihnV+8JcKG3nVYG3R/84QVRGdMAEVkxV4SDVSRDcWixWm5u2blfQ1MfAQ==
-length: 1207
+edSignature: 7V3qUIAhpIO4QRZXiADMu1Lb4JC18rwJGIetpH4Fmb7K8dFpChqqEbgJnd9atrpF7nx+IJ715u5dgDXEZBEuBw==
+length: 1203
 -->
