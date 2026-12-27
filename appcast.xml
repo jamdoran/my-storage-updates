@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+  <channel>
+    <title>My Storage</title>
+    <sparkle:bundleIdentifier>com.jamdoran.MyStorage</sparkle:bundleIdentifier>
+    <item>
+      <title>0.24</title>
+      <pubDate>Sun, 27 Dec 2026 17:10:21 +0000</pubDate>
+      <sparkle:version>25</sparkle:version>
+      <sparkle:shortVersionString>0.24</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>27.1</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- My Storage now keeps itself up to date
+]]></description>
+      <enclosure url="https://github.com/jamdoran/my-storage-updates/releases/download/b25/My-Storage-25.zip" type="application/octet-stream" sparkle:edSignature="NSFWkfVl1iVY5eWNE/uqTgiSABckJt0HdBU2+m7e07KaE0l83+0mseWg4d8dN6Vq8GHynm15Ra2ymi82l4kaDg==" length="3460024"></enclosure>
+    </item>
+  </channel>
+</rss><!-- sparkle-signatures:
+edSignature: o8gSSzRdEsVPEkGLNaIPHbEZzDboqihnV+8JcKG3nVYG3R/84QVRGdMAEVkxV4SDVSRDcWixWm5u2blfQ1MfAQ==
+length: 1207
+-->
