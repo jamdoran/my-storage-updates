@@ -5,20 +5,21 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>My Storage</title>
     <sparkle:bundleIdentifier>com.jamdoran.MyStorage</sparkle:bundleIdentifier>
     <item>
-      <title>0.31</title>
-      <pubDate>Mon, 28 Dec 2026 15:08:25 +0000</pubDate>
-      <sparkle:version>33</sparkle:version>
-      <sparkle:shortVersionString>0.31</sparkle:shortVersionString>
+      <title>0.32</title>
+      <pubDate>Mon, 28 Dec 2026 18:18:05 +0000</pubDate>
+      <sparkle:version>34</sparkle:version>
+      <sparkle:shortVersionString>0.32</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>27.1</sparkle:minimumSystemVersion>
       <description sparkle:format="markdown"><![CDATA[
-- Back up to a folder of your choice, as often as you like, from the new Backup page in Settings
-- If half your things go, the last full backup is kept for good and you are told
-- Restore from any backup: put back what's missing, or make everything as it was
+- Locations: every space, room, location, box and bag on one page, as a list or a board
+- Drag places to rearrange them, one or several at once, with everything in them
+- Add rooms, locations, boxes and bags right where they go
+- Notes on every place, shown beside its name
 ]]></description>
-      <enclosure url="https://github.com/jamdoran/my-storage-updates/releases/download/b33/My-Storage-33.zip" type="application/octet-stream" sparkle:edSignature="stqJ+0JlgzCIkvXD4Sb44IBAFhg46wUsLv5TguUQot+y+TKgj+SGyN7z6sCL1+/bAL7GW/BHeRyavb+qPbiZDg==" length="5629639"></enclosure>
+      <enclosure url="https://github.com/jamdoran/my-storage-updates/releases/download/b34/My-Storage-34.zip" type="application/octet-stream" sparkle:edSignature="gTsv3p2Hql6vGP9Q124fcif7rCmRpMQjcnZ7SlqS46fOwkC6SlqQTClmUo4zv7PMEwyqk0kzNlkAmEaYz0zPAw==" length="5843701"></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: ED1LSNhJgZFPxk2qOuagmXesFOVocQnSkpXkdb8+FB+wTLTPChiqvt0BepaDx57677sAKrjeV5QG10T0ERSACg==
-length: 1425
+edSignature: bzr6L9AQaA4YK4TU37qfxtIooYBDbDH/FmDR+u3hPEctAWEC9pedEsrVK7UUYLrPpFuJ/HTq7w2edZikfKwUDQ==
+length: 1440
 -->
