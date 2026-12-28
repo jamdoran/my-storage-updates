@@ -5,21 +5,18 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>My Storage</title>
     <sparkle:bundleIdentifier>com.jamdoran.MyStorage</sparkle:bundleIdentifier>
     <item>
-      <title>0.32</title>
-      <pubDate>Mon, 28 Dec 2026 18:18:05 +0000</pubDate>
-      <sparkle:version>34</sparkle:version>
-      <sparkle:shortVersionString>0.32</sparkle:shortVersionString>
+      <title>0.34</title>
+      <pubDate>Mon, 28 Dec 2026 21:13:34 +0000</pubDate>
+      <sparkle:version>36</sparkle:version>
+      <sparkle:shortVersionString>0.34</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>27.1</sparkle:minimumSystemVersion>
       <description sparkle:format="markdown"><![CDATA[
-- Locations: every space, room, location, box and bag on one page, as a list or a board
-- Drag places to rearrange them, one or several at once, with everything in them
-- Add rooms, locations, boxes and bags right where they go
-- Notes on every place, shown beside its name
+- Search finds only what you type, and no longer guesses at typos
 ]]></description>
-      <enclosure url="https://github.com/jamdoran/my-storage-updates/releases/download/b34/My-Storage-34.zip" type="application/octet-stream" sparkle:edSignature="gTsv3p2Hql6vGP9Q124fcif7rCmRpMQjcnZ7SlqS46fOwkC6SlqQTClmUo4zv7PMEwyqk0kzNlkAmEaYz0zPAw==" length="5843701"></enclosure>
+      <enclosure url="https://github.com/jamdoran/my-storage-updates/releases/download/b36/My-Storage-36.zip" type="application/octet-stream" sparkle:edSignature="dcr6KTOhuMKHMqg8oL7X2H5QJKysPBjkWEhoQ0H/UiiH4OfeuVmZXyYhbIwYobwFgYX01oax6MwjKEj+KouQDw==" length="5842498"></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: bzr6L9AQaA4YK4TU37qfxtIooYBDbDH/FmDR+u3hPEctAWEC9pedEsrVK7UUYLrPpFuJ/HTq7w2edZikfKwUDQ==
-length: 1440
+edSignature: YuA0mIkF9klSCt+sKh+4IaLM0y77x3MgYNbVhm760i3TmhKXUunYZntdJ84jHXvKoejnMe0/qgKi/dqkLqSoDQ==
+length: 1232
 -->
