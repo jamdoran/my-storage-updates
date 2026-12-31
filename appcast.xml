@@ -5,18 +5,19 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>My Storage</title>
     <sparkle:bundleIdentifier>com.jamdoran.MyStorage</sparkle:bundleIdentifier>
     <item>
-      <title>0.34</title>
-      <pubDate>Mon, 28 Dec 2026 21:13:34 +0000</pubDate>
-      <sparkle:version>36</sparkle:version>
-      <sparkle:shortVersionString>0.34</sparkle:shortVersionString>
+      <title>0.35</title>
+      <pubDate>Thu, 31 Dec 2026 17:43:02 +0000</pubDate>
+      <sparkle:version>37</sparkle:version>
+      <sparkle:shortVersionString>0.35</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>27.1</sparkle:minimumSystemVersion>
       <description sparkle:format="markdown"><![CDATA[
-- Search finds only what you type, and no longer guesses at typos
+- Home button: goes back to the top from anywhere, also ⌘0
+- Items are always shown by their icon; their photos, such as receipts, are kept in their details
 ]]></description>
-      <enclosure url="https://github.com/jamdoran/my-storage-updates/releases/download/b36/My-Storage-36.zip" type="application/octet-stream" sparkle:edSignature="dcr6KTOhuMKHMqg8oL7X2H5QJKysPBjkWEhoQ0H/UiiH4OfeuVmZXyYhbIwYobwFgYX01oax6MwjKEj+KouQDw==" length="5842498"></enclosure>
+      <enclosure url="https://github.com/jamdoran/my-storage-updates/releases/download/b37/My-Storage-37.zip" type="application/octet-stream" sparkle:edSignature="Ai6kJ0SSWXqhCstN98LpwEzrMW3ENgytT25wpB/9zUsDPnZ0bOA5JOC1em3XVNI4KHbDtjOo9iyYkNoK1gy8AQ==" length="5848086"></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: YuA0mIkF9klSCt+sKh+4IaLM0y77x3MgYNbVhm760i3TmhKXUunYZntdJ84jHXvKoejnMe0/qgKi/dqkLqSoDQ==
-length: 1232
+edSignature: iCBPAKG9QTfZ38u8sm1ov3LvehdQMDgxUmH9l0F61qBVwiG/8cTl9lS6ULCejJaEG1kIRhWvqyBLr41TwPiXDA==
+length: 1325
 -->
