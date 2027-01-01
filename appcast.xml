@@ -5,19 +5,20 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>My Storage</title>
     <sparkle:bundleIdentifier>com.jamdoran.MyStorage</sparkle:bundleIdentifier>
     <item>
-      <title>0.37</title>
-      <pubDate>Fri, 01 Jan 2027 14:12:32 +0000</pubDate>
-      <sparkle:version>40</sparkle:version>
-      <sparkle:shortVersionString>0.37</sparkle:shortVersionString>
+      <title>0.39</title>
+      <pubDate>Fri, 01 Jan 2027 23:32:58 +0000</pubDate>
+      <sparkle:version>42</sparkle:version>
+      <sparkle:shortVersionString>0.39</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>27.1</sparkle:minimumSystemVersion>
       <description sparkle:format="markdown"><![CDATA[
-- To check is now called Voice entries
-- Its icon flashes red while there is anything in it
+- Every space, room and location has a number: 113 is the third place in 11
+- Type a location's number when adding something, in place of picking it
+- Barcode is a new field, which the iPhone and iPad can scan
 ]]></description>
-      <enclosure url="https://github.com/jamdoran/my-storage-updates/releases/download/b40/My-Storage-40.zip" type="application/octet-stream" sparkle:edSignature="WiAZpIyL7kwZNytn7+2hTdo7WzscTxMkb174qpajzIhqQeM/rRd0kCWl260MhHvwYfR16LCmvphFI2k4QwvnDg==" length="5870995"></enclosure>
+      <enclosure url="https://github.com/jamdoran/my-storage-updates/releases/download/b42/My-Storage-42.zip" type="application/octet-stream" sparkle:edSignature="Uj6J910zeiRI+r4QKdnsBj/OzCTu8esRAM5S8Igw3FGQ3ivNtsp/x340RmumuHQ2EjASjrLsNOohZ+DuIW/jDg==" length="5906273"></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 1dJ1InbzIW+0IFzbJXOyj6KX0rehKShwNDvkdIKaxlIDWvDAn3XM2jWd5DUHOnfrFRaQLqlYV/YllqQICN1bAw==
-length: 1258
+edSignature: QsAG2NPa0eUDH9QgAVdMgmRKYJ5PpJMcHRxH8RgKBhYf8dv49oumXTiShJkmWQfok1H6XgFOQVpkwYHruRRzDQ==
+length: 1376
 -->
