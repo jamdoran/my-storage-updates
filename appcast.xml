@@ -5,19 +5,19 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>My Storage</title>
     <sparkle:bundleIdentifier>com.jamdoran.MyStorage</sparkle:bundleIdentifier>
     <item>
-      <title>0.36</title>
-      <pubDate>Thu, 31 Dec 2026 23:44:04 +0000</pubDate>
-      <sparkle:version>39</sparkle:version>
-      <sparkle:shortVersionString>0.36</sparkle:shortVersionString>
+      <title>0.37</title>
+      <pubDate>Fri, 01 Jan 2027 14:12:32 +0000</pubDate>
+      <sparkle:version>40</sparkle:version>
+      <sparkle:shortVersionString>0.37</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>27.1</sparkle:minimumSystemVersion>
       <description sparkle:format="markdown"><![CDATA[
-- Things added by voice on the iPhone or iPad wait in To check, in the sidebar, until you confirm them
-- In To check, Warranties and search, clicking anywhere on a row opens it
+- To check is now called Voice entries
+- Its icon flashes red while there is anything in it
 ]]></description>
-      <enclosure url="https://github.com/jamdoran/my-storage-updates/releases/download/b39/My-Storage-39.zip" type="application/octet-stream" sparkle:edSignature="+SkFUfXoFzxJ1Up4kRKul0Q1xHPC/0zxGnVz/wdVWax/PJZdKkUoRey2r3y98MQ5qRdCnord/AFFlRljCsHsDA==" length="5868241"></enclosure>
+      <enclosure url="https://github.com/jamdoran/my-storage-updates/releases/download/b40/My-Storage-40.zip" type="application/octet-stream" sparkle:edSignature="WiAZpIyL7kwZNytn7+2hTdo7WzscTxMkb174qpajzIhqQeM/rRd0kCWl260MhHvwYfR16LCmvphFI2k4QwvnDg==" length="5870995"></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: yri4teOCbh6gdZ5V1FpwpIoTk9FbslPQrihVbuhnmnTc9N3eO5UG51Gpq6lVXhPjKLGqLZr5GVXkNtyOInBzDA==
-length: 1343
+edSignature: 1dJ1InbzIW+0IFzbJXOyj6KX0rehKShwNDvkdIKaxlIDWvDAn3XM2jWd5DUHOnfrFRaQLqlYV/YllqQICN1bAw==
+length: 1258
 -->
